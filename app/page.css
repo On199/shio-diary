@@ -1,0 +1,7 @@
+@keyframes rainbowGlow {
+  0% { box-shadow: 0 0 10px #FF69B4, 0 0 20px #FFB6C1; background: linear-gradient(135deg, #FF69B4, #FFB6C1); }
+  25% { box-shadow: 0 0 12px #FFB6C1, 0 0 24px #FFD6EC; background: linear-gradient(135deg, #FFB6C1, #FFD6EC); }
+  50% { box-shadow: 0 0 14px #FFD6EC, 0 0 28px #FF69B4; background: linear-gradient(135deg, #FFD6EC, #FF69B4); }
+  75% { box-shadow: 0 0 12px #FFB6C1, 0 0 24px #FFD6EC; background: linear-gradient(135deg, #FFB6C1, #FFD6EC); }
+  100% { box-shadow: 0 0 10px #FF69B4, 0 0 20px #FFB6C1; background: linear-gradient(135deg, #FF69B4, #FFB6C1); }
+}
